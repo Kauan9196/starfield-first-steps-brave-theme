@@ -2,6 +2,8 @@
 
 [English](#-english) | [Português (BR)](#-português-br)
 
+![Starfield – First Steps theme on Brave Browser](assets/preview.jpg)
+
 ---
 
 ## 🇺🇸 English
