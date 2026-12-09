@@ -1,0 +1,12 @@
+# Cache compilado pelo Brave/Chromium ao carregar o tema localmente
+Cached Theme.pak
+
+# Chaves privadas / pacotes gerados localmente
+*.pem
+*.crx
+*.zip
+
+# Arquivos de sistema
+.DS_Store
+Thumbs.db
+desktop.ini
